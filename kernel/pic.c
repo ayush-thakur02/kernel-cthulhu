@@ -1,0 +1,26 @@
+/* SPDX-License-Identifier: MIT */
+#include "idt.h"
+
+#include "io.h"
+
+void pic_remap(void)
+{
+    outb(0x20, 0x11);
+    io_wait();
+    outb(0xa0, 0x11);
+    io_wait();
+    outb(0x21, 0x20);
+    io_wait();
+    outb(0xa1, 0x28);
+    io_wait();
+    outb(0x21, 0x04);
+    io_wait();
+    outb(0xa1, 0x02);
+    io_wait();
+    outb(0x21, 0x01);
+    io_wait();
+    outb(0xa1, 0x01);
+    io_wait();
+    outb(0x21, 0x00);
+    outb(0xa1, 0x00);
+}
