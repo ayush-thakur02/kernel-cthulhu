@@ -2,6 +2,7 @@
 #ifndef MINIKERNEL_IDT_H
 #define MINIKERNEL_IDT_H
 
+#include <stddef.h>
 #include <stdint.h>
 
 typedef struct {
