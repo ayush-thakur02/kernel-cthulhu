@@ -7,6 +7,6 @@ RUN apt-get update \
 WORKDIR /src
 COPY . .
 RUN make && make test-host
-RUN useradd --system --uid 10001 --no-create-home minikernel
+RUN useradd --system --uid 10001 --no-create-home kernel-cthulhu
 USER 10001
 CMD ["make", "smoke"]

@@ -44,7 +44,7 @@ void kernel_main(uint32_t multiboot_address)
     }
     serial_init();
     vga_init();
-    kprintf("\nminikernel booting\n");
+    kprintf("\nkernel-cthulhu booting\n");
     pmm_init(memory_upper_kb);
     heap_init();
     gdt_init();

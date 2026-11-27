@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef MINIKERNEL_IDT_H
-#define MINIKERNEL_IDT_H
+#ifndef KERNEL_CTHULHU_IDT_H
+#define KERNEL_CTHULHU_IDT_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -37,4 +37,4 @@ int keyboard_getchar(char *character);
 void isr_handler(Registers *registers);
 void idle_loop(void);
 
-#endif /* MINIKERNEL_IDT_H */
+#endif /* KERNEL_CTHULHU_IDT_H */

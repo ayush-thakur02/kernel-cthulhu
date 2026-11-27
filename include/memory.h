@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef MINIKERNEL_MEMORY_H
-#define MINIKERNEL_MEMORY_H
+#ifndef KERNEL_CTHULHU_MEMORY_H
+#define KERNEL_CTHULHU_MEMORY_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -30,4 +30,4 @@ void ring_init(RingBuffer *ring, char *buffer, size_t capacity);
 int ring_push(RingBuffer *ring, char value);
 int ring_pop(RingBuffer *ring, char *value);
 
-#endif /* MINIKERNEL_MEMORY_H */
+#endif /* KERNEL_CTHULHU_MEMORY_H */

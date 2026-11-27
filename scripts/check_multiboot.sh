@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: MIT
 set -eu
-ELF="${1:-bin/minikernel.elf}"
+ELF="${1:-bin/kernel-cthulhu.elf}"
 if [ ! -f "$ELF" ]; then
     echo "missing $ELF" >&2
     exit 1

@@ -1,4 +1,4 @@
-# minikernel memory notes
+# kernel-cthulhu memory notes
 
 ## 1. Physical frame allocator
 

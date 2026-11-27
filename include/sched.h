@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef MINIKERNEL_SCHED_H
-#define MINIKERNEL_SCHED_H
+#ifndef KERNEL_CTHULHU_SCHED_H
+#define KERNEL_CTHULHU_SCHED_H
 
 #include <stddef.h>
 
@@ -12,4 +12,4 @@ void sched_yield(void);
 void sched_print(void);
 size_t sched_task_count(void);
 
-#endif /* MINIKERNEL_SCHED_H */
+#endif /* KERNEL_CTHULHU_SCHED_H */

@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef MINIKERNEL_IO_H
-#define MINIKERNEL_IO_H
+#ifndef KERNEL_CTHULHU_IO_H
+#define KERNEL_CTHULHU_IO_H
 
 #include <stdarg.h>
 #include <stddef.h>
@@ -37,4 +37,4 @@ static inline void io_wait(void)
     outb(0x80, 0);
 }
 
-#endif /* MINIKERNEL_IO_H */
+#endif /* KERNEL_CTHULHU_IO_H */

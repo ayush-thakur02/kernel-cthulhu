@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: MIT
 set -eu
-ELF="${1:-bin/minikernel.elf}"
+ELF="${1:-bin/kernel-cthulhu.elf}"
 OUTPUT=$(mktemp)
 trap 'rm -f "$OUTPUT"' EXIT
 if ! command -v qemu-system-x86_64 >/dev/null 2>&1; then

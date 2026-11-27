@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef MINIKERNEL_TEST_H
-#define MINIKERNEL_TEST_H
+#ifndef KERNEL_CTHULHU_TEST_H
+#define KERNEL_CTHULHU_TEST_H
 
 #include <stdio.h>
 #include <string.h>
@@ -31,4 +31,4 @@
         failures += test_status != 0;                                         \
     } while (0)
 
-#endif /* MINIKERNEL_TEST_H */
+#endif /* KERNEL_CTHULHU_TEST_H */

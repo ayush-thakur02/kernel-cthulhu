@@ -17,8 +17,8 @@ KERNEL_OBJ := $(patsubst kernel/%.c,$(BUILD_DIR)/kernel/%.o,$(KERNEL_C)) \
 HOST_SRC := kernel/lib.c kernel/pmm.c tests/run_tests.c tests/test_pmm.c \
 	tests/test_lib.c tests/test_ring.c
 HOST_OBJ := $(patsubst %.c,$(BUILD_DIR)/host/%.o,$(HOST_SRC))
-KERNEL := $(BIN_DIR)/minikernel.elf
-HOST_TEST := $(BIN_DIR)/test_minikernel
+KERNEL := $(BIN_DIR)/kernel-cthulhu.elf
+HOST_TEST := $(BIN_DIR)/test_kernel-cthulhu
 
 .PHONY: all test-host run smoke check-multiboot docker clean
 
@@ -56,7 +56,7 @@ smoke: $(KERNEL)
 	sh scripts/qemu_smoke.sh $(KERNEL)
 
 docker:
-	docker build -t minikernel .
+	docker build -t kernel-cthulhu .
 
 clean:
 	rm -rf $(BUILD_DIR) $(BIN_DIR)

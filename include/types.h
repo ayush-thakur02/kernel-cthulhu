@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef MINIKERNEL_TYPES_H
-#define MINIKERNEL_TYPES_H
+#ifndef KERNEL_CTHULHU_TYPES_H
+#define KERNEL_CTHULHU_TYPES_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -13,4 +13,4 @@ typedef int32_t i32;
 typedef int64_t i64;
 typedef size_t usize;
 
-#endif /* MINIKERNEL_TYPES_H */
+#endif /* KERNEL_CTHULHU_TYPES_H */

@@ -1,4 +1,4 @@
-# minikernel
+# kernel-cthulhu
 
 A small x86_64 hobby kernel that boots under QEMU: Multiboot1 entry, long-mode
 transition, identity page tables, GDT/TSS, IDT, PIC/PIT, PS/2 keyboard, serial console,
@@ -69,7 +69,7 @@ Boot flow:
 Requirements: x86_64 gcc/binutils, GNU make, and QEMU for running.
 
 ```bash
-make                 # build bin/minikernel.elf
+make                 # build bin/kernel-cthulhu.elf
 make test-host       # compile and run host-side unit tests
 make check-multiboot # verify the Multiboot header section placement
 make smoke           # boot in QEMU and wait for the shell banner
@@ -84,8 +84,8 @@ and a linker script placing the kernel at 1 MiB. `-lgcc` supplies integer helper
 The image contains the gcc toolchain and QEMU; it builds and smoke-tests the kernel:
 
 ```bash
-docker build -t minikernel .
-docker run --rm minikernel
+docker build -t kernel-cthulhu .
+docker run --rm kernel-cthulhu
 ```
 
 The container runs unprivileged with TCG (no KVM, no host devices).
@@ -99,7 +99,7 @@ help, echo TEXT, ticks, mem, threads, clear, halt
 Expected output is **illustrative**; the kernel was not executed during authoring.
 
 ```text
-minikernel booting
+kernel-cthulhu booting
 memory: total=32768 used=... free=... frames
 kernel ready; type help
 mini> help

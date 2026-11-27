@@ -1,4 +1,4 @@
-# minikernel boot notes
+# kernel-cthulhu boot notes
 
 ## 1. Multiboot header
 
@@ -14,7 +14,7 @@ The linker script keeps `.multiboot` first inside `.text`, which starts at 1 MiB
 header lies inside the first 8 KiB. `scripts/check_multiboot.sh` checks the section
 offset.
 
-QEMU is invoked with `-kernel bin/minikernel.elf`; it enters the ELF entry point in
+QEMU is invoked with `-kernel bin/kernel-cthulhu.elf`; it enters the ELF entry point in
 32-bit protected mode with `%ebx` pointing at the Multiboot information structure.
 
 ## 2. Page tables
